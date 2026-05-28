@@ -1,0 +1,16 @@
+<Application x:Class="ProjectSync.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <!-- 全局样式 -->
+        <SolidColorBrush x:Key="AccentBrush" Color="#007AFF"/>
+        <SolidColorBrush x:Key="SuccessBrush" Color="#34C759"/>
+        <SolidColorBrush x:Key="WarningBrush" Color="#FF9500"/>
+        <SolidColorBrush x:Key="ErrorBrush" Color="#FF3B30"/>
+        <SolidColorBrush x:Key="P0Brush" Color="#FF3B30"/>
+        <SolidColorBrush x:Key="P1Brush" Color="#FF9500"/>
+        <SolidColorBrush x:Key="P2Brush" Color="#FFCC00"/>
+        <SolidColorBrush x:Key="P3Brush" Color="#8E8E93"/>
+    </Application.Resources>
+</Application>

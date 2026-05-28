@@ -1,0 +1,100 @@
+<Window x:Class="ProjectSync.Views.SidebarWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ProjectSync"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Topmost="True" ShowInTaskbar="False" ResizeMode="NoResize"
+        Loaded="Window_Loaded">
+
+    <Border CornerRadius="12,0,0,12" Background="#E0202020" BorderBrush="#30FFFFFF" BorderThickness="1,1,0,1">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- 头部 -->
+            <Grid Grid.Row="0" Margin="12,10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- 项目名下拉 -->
+                <StackPanel Grid.Column="0">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock x:Name="ProjectNameText" Text="ProjectSync" FontSize="14" FontWeight="SemiBold" Foreground="White" Cursor="Hand" MouseDown="ProjectName_Click"/>
+                        <TextBlock x:Name="ProjectCodeText" Text="" FontSize="10" FontFamily="Consolas" Foreground="#888" Margin="6,0,0,0" Padding="4,1" Background="#20FFFFFF" Cursor="Hand" MouseDown="CopyCode_Click"/>
+                        <TextBlock Text="▾" Foreground="#666" Margin="4,0,0,0"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,2,0,0">
+                        <Ellipse x:Name="StatusDot" Width="6" Height="6" Fill="Orange"/>
+                        <TextBlock x:Name="StatusText" Text="离线" FontSize="11" Foreground="#888" Margin="4,0,0,0"/>
+                    </StackPanel>
+                </StackPanel>
+
+                <!-- 折叠/关闭 -->
+                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <Button Content="─" Click="Collapse_Click" Style="{StaticResource HeaderBtn}"/>
+                    <Button Content="✕" Click="Close_Click" Style="{StaticResource HeaderBtn}" Margin="4,0,0,0"/>
+                </StackPanel>
+            </Grid>
+
+            <!-- Tab 栏 -->
+            <Grid Grid.Row="1" Margin="12,0,12,8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Button x:Name="TabTimeline" Content="📅 时间线" Grid.Column="0" Click="Tab_Click" Tag="timeline" Style="{StaticResource TabBtn}"/>
+                <Button x:Name="TabRequirements" Content="📋 需求" Grid.Column="1" Click="Tab_Click" Tag="requirements" Style="{StaticResource TabBtn}"/>
+                <Button x:Name="TabActivity" Content="🔔 动态" Grid.Column="2" Click="Tab_Click" Tag="activity" Style="{StaticResource TabBtn}"/>
+            </Grid>
+
+            <!-- 内容区 -->
+            <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" Margin="8,0,8,8">
+                <StackPanel x:Name="ContentPanel"/>
+            </ScrollViewer>
+        </Grid>
+    </Border>
+
+    <Window.Resources>
+        <Style x:Key="HeaderBtn" TargetType="Button">
+            <Setter Property="Background" Value="#20FFFFFF"/>
+            <Setter Property="Foreground" Value="#888"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Width" Value="24"/>
+            <Setter Property="Height" Value="24"/>
+            <Setter Property="FontSize" Value="10"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="4">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style x:Key="TabBtn" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#AAA"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="8,6"/>
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Bd" Background="{TemplateBinding Background}" CornerRadius="6" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+</Window>

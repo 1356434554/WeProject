@@ -1,0 +1,25 @@
+# Build artifacts
+.build/
+*.o
+*.d
+DerivedData/
+
+# macOS
+.DS_Store
+*.swp
+
+# DMG / binary (too large for git)
+*.dmg
+*.zip
+WeProject.app/
+
+# Node modules
+node_modules/
+
+# Windows build
+ProjectSyncWindows/bin/
+ProjectSyncWindows/obj/
+
+# Icon source (binary)
+*.icns
+*.png

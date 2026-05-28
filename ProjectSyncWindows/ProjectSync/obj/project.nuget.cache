@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "782MRfaR0RI=",
+  "success": true,
+  "projectFilePath": "/Users/nickhrli/Desktop/桌面组件/ProjectSyncWindows/ProjectSync/ProjectSync.csproj",
+  "expectedPackageFiles": [
+    "/Users/nickhrli/.nuget/packages/microsoft.net.illink.tasks/8.0.27/microsoft.net.illink.tasks.8.0.27.nupkg.sha512",
+    "/Users/nickhrli/.nuget/packages/system.text.encodings.web/8.0.0/system.text.encodings.web.8.0.0.nupkg.sha512",
+    "/Users/nickhrli/.nuget/packages/system.text.json/8.0.0/system.text.json.8.0.0.nupkg.sha512",
+    "/Users/nickhrli/.nuget/packages/microsoft.netcore.app.runtime.win-x64/8.0.27/microsoft.netcore.app.runtime.win-x64.8.0.27.nupkg.sha512",
+    "/Users/nickhrli/.nuget/packages/microsoft.windowsdesktop.app.ref/8.0.27/microsoft.windowsdesktop.app.ref.8.0.27.nupkg.sha512",
+    "/Users/nickhrli/.nuget/packages/microsoft.windowsdesktop.app.runtime.win-x64/8.0.27/microsoft.windowsdesktop.app.runtime.win-x64.8.0.27.nupkg.sha512",
+    "/Users/nickhrli/.nuget/packages/microsoft.aspnetcore.app.runtime.win-x64/8.0.27/microsoft.aspnetcore.app.runtime.win-x64.8.0.27.nupkg.sha512",
+    "/Users/nickhrli/.nuget/packages/microsoft.netcore.app.host.win-x64/8.0.27/microsoft.netcore.app.host.win-x64.8.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}
