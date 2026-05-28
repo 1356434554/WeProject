@@ -24,3 +24,4 @@ ProjectSyncWindows/publish/
 # Icon source (binary)
 *.icns
 *.png
+.claude/

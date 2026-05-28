@@ -39,7 +39,7 @@ WeProject 是一款常驻桌面的半透明侧边栏应用，通过云端服务�
 
 ### macOS
 
-1. 下载 [WeProject-Mac.dmg](http://21.91.242.20:9800/download/WeProject-Mac.dmg)
+1. 从 Releases 下载 `WeProject-Mac.dmg`
 2. 打开 DMG → 拖拽 `WeProject.app` 到 Applications
 3. 首次打开如提示"已损坏"，执行：
    ```bash
@@ -72,20 +72,20 @@ swift build -c release
 
 ```bash
 # 查看项目
-curl http://21.91.242.20:9800/api/project/{CODE}
+curl http://{SERVER}/api/project/{CODE}
 
 # 添加需求
-curl -X POST http://21.91.242.20:9800/api/project/{CODE}/requirements \
+curl -X POST http://{SERVER}/api/project/{CODE}/requirements \
   -H "Content-Type: application/json" \
   -d '{"title": "需求标题", "assignees": ["张三"], "priority": 1}'
 
 # 添加里程碑
-curl -X POST http://21.91.242.20:9800/api/project/{CODE}/milestones \
+curl -X POST http://{SERVER}/api/project/{CODE}/milestones \
   -H "Content-Type: application/json" \
   -d '{"title": "v2.0 发布", "targetDate": "2026-06-15T00:00:00Z"}'
 
 # 发送强提醒
-curl -X POST http://21.91.242.20:9800/api/project/{CODE}/notify \
+curl -X POST http://{SERVER}/api/project/{CODE}/notify \
   -H "Content-Type: application/json" \
   -d '{"title": "紧急", "message": "请立即查看", "fullscreen": true}'
 ```

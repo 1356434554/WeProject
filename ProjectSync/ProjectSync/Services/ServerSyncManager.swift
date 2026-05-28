@@ -4,9 +4,9 @@ import Foundation
 @MainActor
 final class ServerSyncManager: ObservableObject {
 
-    // MARK: - 配置
+    // MARK: - 配置（部署时修改为你自己的服务器地址）
 
-    static let serverHost = "21.91.242.20"
+    static let serverHost = "YOUR_SERVER_IP"
     static let serverPort = 9800
     static var serverURL: String { "\(serverHost):\(serverPort)" }
     static var httpBase: String { "http://\(serverURL)" }

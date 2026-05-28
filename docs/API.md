@@ -3,7 +3,7 @@
 ## 服务器地址
 
 ```
-http://21.91.242.20:9800
+http://{YOUR_SERVER}:9800
 ```
 
 所有设备、所有网络均可访问。
@@ -54,7 +54,7 @@ http://21.91.242.20:9800
 ### GET /api/status
 
 ```bash
-curl http://21.91.242.20:9800/api/status
+curl http://{YOUR_SERVER}:9800/api/status
 ```
 
 响应：
@@ -73,7 +73,7 @@ curl http://21.91.242.20:9800/api/status
 ### GET /api/project/{CODE}
 
 ```bash
-curl http://21.91.242.20:9800/api/project/ABC123
+curl http://{YOUR_SERVER}:9800/api/project/ABC123
 ```
 
 响应：
@@ -94,7 +94,7 @@ curl http://21.91.242.20:9800/api/project/ABC123
 ### POST /api/project
 
 ```bash
-curl -X POST http://21.91.242.20:9800/api/project \
+curl -X POST http://{YOUR_SERVER}:9800/api/project \
   -H "Content-Type: application/json" \
   -d '{"name": "我的项目", "code": "XYZ789"}'
 ```
@@ -104,7 +104,7 @@ curl -X POST http://21.91.242.20:9800/api/project \
 ### POST /api/project/{CODE}/requirements
 
 ```bash
-curl -X POST http://21.91.242.20:9800/api/project/ABC123/requirements \
+curl -X POST http://{YOUR_SERVER}:9800/api/project/ABC123/requirements \
   -H "Content-Type: application/json" \
   -d '{
     "title": "登录功能开发",
@@ -130,7 +130,7 @@ curl -X POST http://21.91.242.20:9800/api/project/ABC123/requirements \
 ### PATCH /api/project/{CODE}/requirements/{ID}
 
 ```bash
-curl -X PATCH http://21.91.242.20:9800/api/project/ABC123/requirements/uuid-here \
+curl -X PATCH http://{YOUR_SERVER}:9800/api/project/ABC123/requirements/uuid-here \
   -H "Content-Type: application/json" \
   -d '{"status": "completed"}'
 ```
@@ -148,7 +148,7 @@ curl -X PATCH http://21.91.242.20:9800/api/project/ABC123/requirements/uuid-here
 ### DELETE /api/project/{CODE}/requirements/{ID}
 
 ```bash
-curl -X DELETE http://21.91.242.20:9800/api/project/ABC123/requirements/uuid-here
+curl -X DELETE http://{YOUR_SERVER}:9800/api/project/ABC123/requirements/uuid-here
 ```
 
 ---
@@ -156,7 +156,7 @@ curl -X DELETE http://21.91.242.20:9800/api/project/ABC123/requirements/uuid-her
 ### POST /api/project/{CODE}/milestones
 
 ```bash
-curl -X POST http://21.91.242.20:9800/api/project/ABC123/milestones \
+curl -X POST http://{YOUR_SERVER}:9800/api/project/ABC123/milestones \
   -H "Content-Type: application/json" \
   -d '{
     "title": "v2.0 发布",
@@ -179,7 +179,7 @@ curl -X POST http://21.91.242.20:9800/api/project/ABC123/milestones \
 ### POST /api/project/{CODE}/notify
 
 ```bash
-curl -X POST http://21.91.242.20:9800/api/project/ABC123/notify \
+curl -X POST http://{YOUR_SERVER}:9800/api/project/ABC123/notify \
   -H "Content-Type: application/json" \
   -d '{
     "title": "紧急通知",
@@ -210,7 +210,7 @@ curl -X POST http://21.91.242.20:9800/api/project/ABC123/notify \
 ## WebSocket
 
 ```
-ws://21.91.242.20:9800/ws
+ws://{YOUR_SERVER}:9800/ws
 ```
 
 连接后发送 hello：
