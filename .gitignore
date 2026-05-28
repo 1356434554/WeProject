@@ -19,6 +19,7 @@ node_modules/
 # Windows build
 ProjectSyncWindows/bin/
 ProjectSyncWindows/obj/
+ProjectSyncWindows/publish/
 
 # Icon source (binary)
 *.icns
